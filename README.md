@@ -21,6 +21,7 @@
   <img src="https://img.icons8.com/?size=100&id=qGUfLiYi1bRN&format=png&color=000000" height="40" alt="my sql logo" />
   <img src="https://img.icons8.com/?size=100&id=EzPCiQUqWWEa&format=png&color=000000" height="40" alt="bootstrap logo" />
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/matlab.png" height="40" alt="matlab logo"  />
+  <img src="https://img.icons8.com/?size=100&id=Rc0Xn5AtE8kX&format=png&color=000000" height="40" alt="python logo" />
 </div>
 
 ###
